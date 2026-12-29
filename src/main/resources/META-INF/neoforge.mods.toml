@@ -1,0 +1,18 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "MIT"
+
+[[mods]]
+modId = "tiktoklive"
+version = "${file.jarVersion}"
+displayName = "TikTok Live"
+description = '''
+Conecta em lives do TikTok via WebSocket da Euler Stream.
+'''
+
+[[dependencies.tiktoklive]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.244,)"
+ordering = "NONE"
+side = "BOTH"
